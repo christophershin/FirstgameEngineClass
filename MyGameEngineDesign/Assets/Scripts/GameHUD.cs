@@ -1,8 +1,7 @@
-using System.Collections;
+
 using System.Collections.Generic;
 using Chapter.Singleton;
 using TMPro;
-using UnityEditor.PackageManager;
 using UnityEngine;
 
 public class GameHUD : Singleton<GameHUD>, IObserver

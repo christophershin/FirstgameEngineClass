@@ -164,8 +164,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameHUD
   playerSubject: []
-  playerHealthBar: {fileID: 0}
-  ammoText: {fileID: 0}
   Score: {fileID: 1053267616}
 --- !u!1001 &426256531
 PrefabInstance:
@@ -425,7 +423,7 @@ MonoBehaviour:
   EnemySpawnerPrefab:
   - {fileID: 426256532}
   - {fileID: 1190396848}
-  poolSize: 40
+  poolSize: 20
   rowcount: 0
   collumCount: 0
   spawnTimerMax: 5
