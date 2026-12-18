@@ -13,6 +13,7 @@ public abstract class BaseEnemy : Subject
 
     void Start()
     {
+        
         health = maxHealth;
     }
     void OnEnable()
@@ -40,6 +41,7 @@ public abstract class BaseEnemy : Subject
         if (health <= 0.0f)
         {
             ReturnToPool();
+            GameHUD.Instance.AddSubject(this);
             NotifyObserver(Events.EnemyDied, health, maxHealth);
         }
 
@@ -62,7 +64,7 @@ public abstract class BaseEnemy : Subject
         if(collision.gameObject.tag == "PlayerAttack")
         {
             TakeDamage(1000);
-            Debug.Log("destroyed");
+
         }
     }
 }

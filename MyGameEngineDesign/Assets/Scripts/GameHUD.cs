@@ -1,10 +1,11 @@
 using System.Collections;
 using System.Collections.Generic;
+using Chapter.Singleton;
 using TMPro;
 using UnityEditor.PackageManager;
 using UnityEngine;
 
-public class GameHUD : MonoBehaviour, IObserver
+public class GameHUD : Singleton<GameHUD>, IObserver
 {
 
     [SerializeField] private List<Subject> playerSubject;
@@ -46,7 +47,16 @@ public class GameHUD : MonoBehaviour, IObserver
         {
             scoreCount += 10;
             Score.text = "Score: " + scoreCount;
+            Debug.Log("destroyed");
         }
     }
+
+
+    public void AddSubject(Subject sub)
+    {
+        playerSubject.Add(sub);
+    }
+
+
 
 }
