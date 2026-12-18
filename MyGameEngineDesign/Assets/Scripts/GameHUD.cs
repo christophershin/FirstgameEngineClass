@@ -10,6 +10,8 @@ public class GameHUD : MonoBehaviour, IObserver
     [SerializeField] private List<Subject> playerSubject;
     [SerializeField] RectTransform playerHealthBar;
     [SerializeField] private TextMeshProUGUI ammoText;
+    [SerializeField] private TextMeshProUGUI Score;
+    private int scoreCount = 0;
 
     private void OnEnable()
     {
@@ -38,6 +40,12 @@ public class GameHUD : MonoBehaviour, IObserver
         if (events == Events.shoot)
         {
             ammoText.text = value + " / " + maxValue + " ammo";
+        }
+
+        if(events == Events.EnemyDied)
+        {
+            scoreCount += 10;
+            Score.text = "Score: " + scoreCount;
         }
     }
 

@@ -40,7 +40,7 @@ public class EnemyWaveManager : Singleton<EnemyWaveManager>
         if (spawnTimer <= 0)
         {
             GameObject enemy = GetEnemy();
-            enemy.transform.position = player.transform.position + new Vector3(0, 0, 10);
+            enemy.transform.position = player.transform.position + new Vector3(0, 20, 0);
 
             spawnTimer = spawnTimerMax;
         }

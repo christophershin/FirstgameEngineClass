@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 9201953740071780960}
   - component: {fileID: 760756571839548151}
   - component: {fileID: 7260816577492605596}
+  - component: {fileID: 6978581467736865456}
   m_Layer: 0
   m_Name: Alien2
   m_TagString: Untagged
@@ -156,3 +157,17 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &6978581467736865456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1549865853937341409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc9fab998763a2446aa598b7d1977a88, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BasicAlien
+  health: 25
+  maxHealth: 100

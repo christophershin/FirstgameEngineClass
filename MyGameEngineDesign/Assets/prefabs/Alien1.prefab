@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6643087287533546717}
   - component: {fileID: 957556003811605900}
   - component: {fileID: 2320664922834123210}
+  - component: {fileID: 5442860030887233847}
   m_Layer: 0
   m_Name: Alien1
   m_TagString: Untagged
@@ -156,3 +157,17 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.21133333}
   m_Radius: 0.5
+--- !u!114 &5442860030887233847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4459887128474310421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f778f4d90971e54aba4dba8b2c2a9aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AlienShooter
+  health: 25
+  maxHealth: 100

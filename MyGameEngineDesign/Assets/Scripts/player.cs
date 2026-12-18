@@ -40,7 +40,7 @@ public class player : MonoBehaviour
 
     void Shoot()
     {
-        GameObject laz = Instantiate(lazer, transform);
+        GameObject laz = Instantiate(lazer);
         laz.transform.position = transform.position;
     }
 

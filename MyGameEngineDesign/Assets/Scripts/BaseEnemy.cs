@@ -5,6 +5,7 @@ public abstract class BaseEnemy : Subject
 {
 
     public abstract void attack();
+
     [SerializeField] protected float health = 25f;
 
     [SerializeField]
@@ -39,7 +40,7 @@ public abstract class BaseEnemy : Subject
         if (health <= 0.0f)
         {
             ReturnToPool();
-            NotifyObserver(Events.EnemyDied, currentMagAmmo, magSize);
+            NotifyObserver(Events.EnemyDied, health, maxHealth);
         }
 
     }
@@ -55,5 +56,13 @@ public abstract class BaseEnemy : Subject
         gameObject.SetActive(false);
     }
 
-
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        
+        if(collision.gameObject.tag == "PlayerAttack")
+        {
+            health -= 1000;
+            Debug.Log("destroyed");
+        }
+    }
 }

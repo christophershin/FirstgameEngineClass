@@ -170,3 +170,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::player
   moveSpeed: 1
+  lazer: {fileID: 7030633221462294714, guid: 99123687b06f12545a97ce18a95721d9, type: 3}
