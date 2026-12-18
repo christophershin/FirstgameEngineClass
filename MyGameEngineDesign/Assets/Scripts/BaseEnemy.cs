@@ -61,7 +61,7 @@ public abstract class BaseEnemy : Subject
         
         if(collision.gameObject.tag == "PlayerAttack")
         {
-            health -= 1000;
+            TakeDamage(1000);
             Debug.Log("destroyed");
         }
     }
