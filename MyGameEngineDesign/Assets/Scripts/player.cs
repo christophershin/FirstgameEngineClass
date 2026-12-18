@@ -9,6 +9,7 @@ public class player : MonoBehaviour
 {
 
     public float moveSpeed = 1f;
+    public GameObject lazer;
 
 
 
@@ -24,9 +25,23 @@ public class player : MonoBehaviour
 
         transform.position += moveDirection * moveSpeed * Time.deltaTime;
 
+
+        if(Input.GetMouseButtonDown(0))
+        {
+            Debug.Log("shoot");
+            Shoot();
+        }
+
     }
 
 
 
+
+
+    void Shoot()
+    {
+        GameObject laz = Instantiate(lazer, transform);
+        laz.transform.position = transform.position;
+    }
 
 }

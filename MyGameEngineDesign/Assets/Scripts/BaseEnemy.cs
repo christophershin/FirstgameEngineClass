@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections;
 
-public abstract class BaseEnemy : MonoBehaviour
+public abstract class BaseEnemy : Subject
 {
 
     public abstract void attack();
@@ -37,7 +37,11 @@ public abstract class BaseEnemy : MonoBehaviour
     {
         health -= amount;
         if (health <= 0.0f)
+        {
             ReturnToPool();
+            NotifyObserver(Events.EnemyDied, currentMagAmmo, magSize);
+        }
+
     }
 
     public void setActivate()
@@ -50,5 +54,6 @@ public abstract class BaseEnemy : MonoBehaviour
     {
         gameObject.SetActive(false);
     }
+
 
 }
