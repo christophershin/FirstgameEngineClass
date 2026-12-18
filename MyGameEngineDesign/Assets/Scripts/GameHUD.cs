@@ -9,8 +9,7 @@ public class GameHUD : Singleton<GameHUD>, IObserver
 {
 
     [SerializeField] private List<Subject> playerSubject;
-    [SerializeField] RectTransform playerHealthBar;
-    [SerializeField] private TextMeshProUGUI ammoText;
+
     [SerializeField] private TextMeshProUGUI Score;
     private int scoreCount = 0;
 
@@ -37,11 +36,6 @@ public class GameHUD : Singleton<GameHUD>, IObserver
 
     public void OnNotify(Events events, float value, float maxValue)
     {
-
-        if (events == Events.shoot)
-        {
-            ammoText.text = value + " / " + maxValue + " ammo";
-        }
 
         if(events == Events.EnemyDied)
         {
